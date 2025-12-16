@@ -1,0 +1,1 @@
+this is notebook template to be used with obsidian and optionaly with codium
