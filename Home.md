@@ -1,5 +1,5 @@
 > _Inceptorium Apokryf @ 2025_
-# wiki almanac about [technomantic-craftbook 0.1.0.0][link-to-project] 
+# wiki almanac about [technomantic-craftbook 0.1.0][link-to-project] 
 ```
 88""Yb    db    .dP"Y8 888888          8888b.  888888 
 88__dP   dPYb   `Ybo." 88__   ________  8I  Yb 88__   
@@ -20,9 +20,9 @@ Yb    dP 88b 88  dP"Yb  888888 888888 .dP"Y8
 ```
 ```
 
-  ------------------------------------
-< Mind your words, they are important. >
-  ------------------------------------
+  -----------------------------------
+< Approachable is better than simple. >
+  -----------------------------------
    \   ^__^
     \  (oo)\_______
        (__)\       )\/\

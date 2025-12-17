@@ -1,5 +1,5 @@
 technomancer entry at
-UNIXUSAT1765963362703
+UNIXUSAT1765963781631
 by identified entity
 Sett Sarverott A.A.B.
 ```toml
@@ -12,23 +12,24 @@ here this document that
 describes full scope of state
 developed been used as resultant
 publicators commision. Current version:
-- pyproject.toml declares: < devnotes-template@0.1.0.0 >
-- packages.json declares: < technomantic-craftbook 0.1.0.0 >
+- pyproject.toml declares: < devnotes-template@0.1.0 >
+- packages.json declares: < technomantic-craftbook 0.1.0 >
 git status is as follow:
  - -  m .docs
 branches existing now is listed below with current branch marked by `*`:
 * master
   remotes/origin/master
 submodular git repos are included:
- -  f331e120e96b1d6fe4be054f7bfbdc1561226b09 .docs (heads/master)
+ -  19af4e2e46ef8c27b6b7e22b6812261d3af2d42d .docs (heads/master)
 their raport of composition stands as follow:
 Entering '.docs'
 - status:
  - -  M Home.md
  - -  M rdddat.md
 - logs:
- - - f331e120e96b1d6fe4be054f7bfbdc1561226b09	sarverott@gmail.com	5 minutes ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.1.0.0&py_ver:technomantic-craftbook 0.1.0.0] before quick assertion
- - - 0e6012ea52e7c1f35d7d585368f1f2c726225acd	sarverott@gmail.com	12 minutes ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.1.0.0&py_ver:technomantic-craftbook 0.1.0.0] before quick assertion
+ - - 19af4e2e46ef8c27b6b7e22b6812261d3af2d42d	sarverott@gmail.com	7 minutes ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.1.0.0&py_ver:technomantic-craftbook 0.1.0.0] before quick assertion
+ - - f331e120e96b1d6fe4be054f7bfbdc1561226b09	sarverott@gmail.com	12 minutes ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.1.0.0&py_ver:technomantic-craftbook 0.1.0.0] before quick assertion
+ - - 0e6012ea52e7c1f35d7d585368f1f2c726225acd	sarverott@gmail.com	19 minutes ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.1.0.0&py_ver:technomantic-craftbook 0.1.0.0] before quick assertion
  - - 37d25f6f9750f743e702d08f75ea7b43c70fdf52	sarverott@gmail.com	7 hours ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.0.1&py_ver:technomantic-craftbook 0.0.1] before quick assertion
  - - 7a92c56338a1d1411c29e09f8fd3cb24388a43fc	sarverott@gmail.com	13 hours ago	Initial Home page
  - - 2b545261898fccf4654a0e7a0e73485dc8bde318	sarverott@gmail.com	13 hours ago	Initial Home page- branches:
@@ -38,7 +39,7 @@ Entering '.docs'
 content of project dir currently is presenting like that:
 ```json
 [
-  {"type":"directory","name":".","size":432434659,"time":"UNIXUSAT1765963291000","contents":[
+  {"type":"directory","name":".","size":433153260,"time":"UNIXUSAT1765963372000","contents":[
     {"type":"file","name":"AGENTS.md","size":7596,"time":"UNIXUSAT1765927025000"},
     {"type":"file","name":"biome.json","size":494,"time":"UNIXUSAT1765946113000"},
     {"type":"directory","name":"commonroutines","size":57189,"time":"UNIXUSAT1765962118000","contents":[
@@ -8990,14 +8991,16 @@ content of project dir currently is presenting like that:
         {"type":"file","name":"README.md","size":31177,"time":"UNIXUSAT1765918702000"}
       ]}
     ]},
-    {"type":"file","name":"package.json","size":1094,"time":"UNIXUSAT1765946781000"},
-    {"type":"file","name":"package-lock.json","size":146147,"time":"UNIXUSAT1765963037000"},
-    {"type":"file","name":"pyproject.toml","size":842,"time":"UNIXUSAT1765948761000"},
+    {"type":"file","name":"package.json","size":1092,"time":"UNIXUSAT1765963609000"},
+    {"type":"file","name":"package-lock.json","size":113516,"time":"UNIXUSAT1765963372000"},
+    {"type":"file","name":"pylock.toml","size":586614,"time":"UNIXUSAT1765963367000"},
+    {"type":"file","name":"pyproject.toml","size":840,"time":"UNIXUSAT1765963596000"},
     {"type":"file","name":"README.md","size":0,"time":"UNIXUSAT1765913061000"},
+    {"type":"file","name":"requirements.txt","size":164509,"time":"UNIXUSAT1765963368000"},
     {"type":"directory","name":"scafoldings","size":0,"time":"UNIXUSAT1765912994000"},
     {"type":"file","name":"start.py","size":100,"time":"UNIXUSAT1765919074000"},
     {"type":"file","name":"Taskfile.yml","size":1145,"time":"UNIXUSAT1765962965000"},
-    {"type":"directory","name":"toolscripts","size":7524,"time":"UNIXUSAT1765961610000","contents":[
+    {"type":"directory","name":"toolscripts","size":7583,"time":"UNIXUSAT1765961610000","contents":[
       {"type":"file","name":"begin-to-listen-for-changes.js","size":517,"time":"UNIXUSAT1765952491000"},
       {"type":"file","name":"extend-commit-messages.py","size":0,"time":"UNIXUSAT1765952834000"},
       {"type":"file","name":"prepare-agents-md.js","size":630,"time":"UNIXUSAT1765927156000"},
@@ -9009,14 +9012,14 @@ content of project dir currently is presenting like that:
       {"type":"file","name":"ruff-rules-identify.py","size":0,"time":"UNIXUSAT1765961575000"},
       {"type":"file","name":"submodule-upgrading.sh","size":320,"time":"UNIXUSAT1765939188000"},
       {"type":"file","name":"Taskfile.yml","size":127,"time":"UNIXUSAT1765944466000"},
-      {"type":"file","name":"version-shifter.sh","size":170,"time":"UNIXUSAT1765940972000"},
+      {"type":"file","name":"version-shifter.sh","size":229,"time":"UNIXUSAT1765963745000"},
       {"type":"file","name":"wiki-home-print.sh","size":1218,"time":"UNIXUSAT1765962006000"}
     ]},
-    {"type":"file","name":"uv.lock","size":602159,"time":"UNIXUSAT1765948761000"},
+    {"type":"file","name":"uv.lock","size":602159,"time":"UNIXUSAT1765963372000"},
     {"type":"directory","name":"visuals-of-flow","size":0,"time":"UNIXUSAT1765913032000"}
   ]}
 ,
-  {"type":"report","size":1821204806,"directories":1012,"files":6961}
+  {"type":"report","size":1821923412,"directories":1012,"files":6963}
 ]
 ```
 at now status of task declaration looks like that:
@@ -9171,20 +9174,26 @@ at now status of task declaration looks like that:
 }
 ```
 until now records of git story:
- - 0813b2d010385fbc715e2c045db6b251f59183ae	sarverott@gmail.com	51 seconds ago	refreshing locks and remaking preparations  with now pointing UNIXUSAT1765963313516
- - 327245eba428dde85580c470d35a3d00f00e0212	sarverott@gmail.com	5 minutes ago	quick assertion of routine procedures before new version  with now pointing UNIXUSAT1765963035239
- - eef9d5b83c7b533d040b06411f957141e5d18b83	sarverott@gmail.com	6 minutes ago	fixing prepublication routines  with now pointing UNIXUSAT1765963000750
- - 59f7c362cdc18397cc72b2a3d7810467214ad853	sarverott@gmail.com	12 minutes ago	uv export to basic requirements python file at publish of new vesion on now at UNIXUSAT1765962616331  with now pointing UNIXUSAT1765962616382
- - 7a2a50e99179d080fa8cf7c8cd4fbc93ecda1120	sarverott@gmail.com	12 minutes ago	uv export to pylock at publish of new vesion on now at UNIXUSAT1765962616177  with now pointing UNIXUSAT1765962616227
- - 7c22889b2df86a51e262c524880f831efe5e43f8	sarverott@gmail.com	12 minutes ago	quick assertion of routine procedures before new version  with now pointing UNIXUSAT1765962615902
- - 645e857b59dd54bef839a7e68ab33f508c18455b	sarverott@gmail.com	13 minutes ago	updating husky scripts  with now pointing UNIXUSAT1765962571979
- - 7ee42f7c44639ab78a46d1c8a751a702a5a70d76	sarverott@gmail.com	15 minutes ago	initializing biome, moving index.js and handler.py  with now pointing UNIXUSAT1765962481512
+ - 1c7fbb3d1fa90312648b355637c3295d5e9c43c7	sarverott@gmail.com	25 seconds ago	fixing state errors  with now pointing UNIXUSAT1765963758280
+ - bcfe9519a02eeb9df190cfa11e0520dbe2cb757c	sarverott@gmail.com	7 minutes ago	version shifts! current GRIH taging points on 0.2.0.0  with now pointing UNIXUSAT1765963372908
+ - f018ebef226bee9dc986bff7cc2231e1c08d993f	sarverott@gmail.com	7 minutes ago	npm package refresh with fixes including locking procedure at publish of new vesion  on now at UNIXUSAT1765963372116  with now pointing UNIXUSAT1765963372163
+ - 4351da15584bc9c9eb5c72b5ce82878698e21899	sarverott@gmail.com	7 minutes ago	uv export to basic requirements python file at publish of new vesion on now at UNIXUSAT1765963368134  with now pointing UNIXUSAT1765963368180
+ - 9becf643cde53ff324bd145e7d1ccdb5361d0bf8	sarverott@gmail.com	7 minutes ago	uv export to pylock at publish of new vesion on now at UNIXUSAT1765963367988  with now pointing UNIXUSAT1765963368037
+ - 162f1416ba885fc972382c7402a357ba0e0633fc	sarverott@gmail.com	7 minutes ago	quick assertion of routine procedures before new version  with now pointing UNIXUSAT1765963367766
+ - 0813b2d010385fbc715e2c045db6b251f59183ae	sarverott@gmail.com	8 minutes ago	refreshing locks and remaking preparations  with now pointing UNIXUSAT1765963313516
+ - 327245eba428dde85580c470d35a3d00f00e0212	sarverott@gmail.com	12 minutes ago	quick assertion of routine procedures before new version  with now pointing UNIXUSAT1765963035239
+ - eef9d5b83c7b533d040b06411f957141e5d18b83	sarverott@gmail.com	13 minutes ago	fixing prepublication routines  with now pointing UNIXUSAT1765963000750
+ - 59f7c362cdc18397cc72b2a3d7810467214ad853	sarverott@gmail.com	19 minutes ago	uv export to basic requirements python file at publish of new vesion on now at UNIXUSAT1765962616331  with now pointing UNIXUSAT1765962616382
+ - 7a2a50e99179d080fa8cf7c8cd4fbc93ecda1120	sarverott@gmail.com	19 minutes ago	uv export to pylock at publish of new vesion on now at UNIXUSAT1765962616177  with now pointing UNIXUSAT1765962616227
+ - 7c22889b2df86a51e262c524880f831efe5e43f8	sarverott@gmail.com	19 minutes ago	quick assertion of routine procedures before new version  with now pointing UNIXUSAT1765962615902
+ - 645e857b59dd54bef839a7e68ab33f508c18455b	sarverott@gmail.com	20 minutes ago	updating husky scripts  with now pointing UNIXUSAT1765962571979
+ - 7ee42f7c44639ab78a46d1c8a751a702a5a70d76	sarverott@gmail.com	22 minutes ago	initializing biome, moving index.js and handler.py  with now pointing UNIXUSAT1765962481512
  - 52a28129de09751485d6bfa47ea89f65684891df	sarverott@gmail.com	4 hours ago	wiki-generator preparements  - pre-test -  - post-test -
  - 4ccb574f3f3462755b292f0c86f44d7d1691a3f3	sarverott@gmail.com	5 hours ago	last test of commit edition flow  - pre-test -  - post-test -
  - 2a4a54035735db5921abe31c62457db8b1a185ea	sarverott@gmail.com	5 hours ago	one more test
  - 21e04b01bd012e8c5c305adfcae9113a51d5edb4	sarverott@gmail.com	5 hours ago	testing of commiting mechanics
  - fd36a24a4e120c1663bcc9a602722427a7132c44	sarverott@gmail.com	5 hours ago	testing message hook
- - 78b7b3e0d8888bbb97b5c1c6eb0dcd51c9905f84	sarverott@gmail.com	6 hours ago	0.1.0
+ - 78b7b3e0d8888bbb97b5c1c6eb0dcd51c9905f84	sarverott@gmail.com	7 hours ago	0.1.0
  - c375f4cedc64f3a2b9aed929fb073ebf32559f6d	sarverott@gmail.com	7 hours ago	version shifts
  - f0660a642484e159bb4161b93c6005b79153828a	sarverott@gmail.com	7 hours ago	production of publication setup files at publish of vesion new
  - fce44b3781113223dd774856a25218d5b3515758	sarverott@gmail.com	7 hours ago	npm package refresh with fixes including locking procedure at publish of new vesion
@@ -9201,7 +9210,7 @@ until now records of git story:
  - c5efa6cf106a3dc7fe8e2bbec5ea07d821207da3	sarverott@gmail.com	13 hours ago	CRAFTSET :: bash git python,node,GitBook,GitHubPages,c,cmake,c++,rust,composer,laravel #  [UNIXUSAT=1765915631443]
  - b9d802f1ef6b741ce97508b33e2d2ea0977b2252	sarverott@gmail.com	13 hours ago	first committhe current npm dependential chain by npm is show here:
 ```sh
-devnotes-template@0.1.0.0 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive
+devnotes-template@0.1.0 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive
 ├─┬ @biomejs/biome@2.3.9
 │ ├── @biomejs/cli-darwin-arm64@2.3.9
 │ ├── @biomejs/cli-darwin-x64@2.3.9
@@ -9685,7 +9694,7 @@ devnotes-template@0.1.0.0 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/t
 ```
 ### current pip dependential chain by uv is show here:
 ```sh
-technomantic-craftbook v0.1.0.0
+technomantic-craftbook v0.1.0
 ├── beautifulsoup4 v4.14.3
 │   ├── soupsieve v2.8
 │   └── typing-extensions v4.15.0
@@ -10063,7 +10072,7 @@ further changes can be monitored at pointed url location
 {"url":"https://github.com/The-Apokryf/base-devnotes-template"}
 ```
 at least now where we have pointed current now pointer on
-UNIXUSAT1765963365089
+UNIXUSAT1765963784187
 > warm greetings and good luck charm from me behind
 > wall that closing the past out of time known
 > as present across the time to the future wanderers
