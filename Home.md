@@ -1,5 +1,5 @@
 > _Inceptorium Apokryf @ 2025_
-# wiki almanac about [technomantic-craftbook 0.3.0][link-to-project] 
+# wiki almanac about [technomantic-craftbook 0.4.0][link-to-project] 
 ```
  _                         _                  _          
 | |__  __ _ ___ ___ ___ __| |_____ ___ _  ___| |_ ___ ___
@@ -15,9 +15,9 @@
 > standard obsidian vault notebook 
 ```
 
-  -------------------
-< Accessible for all. >
-  -------------------
+  -------------------------------
+< Responsive is better than fast. >
+  -------------------------------
    \   ^__^
     \  (oo)\_______
        (__)\       )\/\
