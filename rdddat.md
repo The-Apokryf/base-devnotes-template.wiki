@@ -1,5 +1,5 @@
 technomancer entry at
-UNIXUSAT1765939735813
+UNIXUSAT1765962610454
 by identified entity
 Sett Sarverott A.A.B.
 ```toml
@@ -12,47 +12,61 @@ here this document that
 describes full scope of state
 developed been used as resultant
 publicators commision. Current version:
-- pyproject.toml declares: < devnotes-template@0.0.1 >
-- packages.json declares: < technomantic-craftbook 0.0.1 >
+- pyproject.toml declares: < devnotes-template@0.1.0.0 >
+- packages.json declares: < technomantic-craftbook 0.1.0.0 >
 git status is as follow:
- - -  ? .docs
- - -  M AGENTS.md
+ - -  m .docs
  - -  M Taskfile.yml
- - -  D package-lock.json
- - -  D pylock.toml
+ - -  M package-lock.json
+ - -  M package.json
  - -  M pyproject.toml
- - -  D requirements.txt
- - - ?? .husky/post-push
- - - ?? .husky/pre-push
- - - ?? index.json
- - - ?? toolscripts/
+ - -  M toolscripts/prepublication-routines.sh
+ - -  M toolscripts/wiki-home-print.sh
+ - -  M uv.lock
+ - - ?? commonroutines/
+ - - ?? toolscripts/Taskfile.yml
+ - - ?? toolscripts/begin-to-listen-for-changes.js
+ - - ?? toolscripts/extend-commit-messages.py
+ - - ?? toolscripts/preparing-npm-solvery.sh
+ - - ?? toolscripts/py-shell-pipe-json.py
+ - - ?? toolscripts/repo-info.sh
+ - - ?? toolscripts/ruff-rules-identify.py
+ - - ?? toolscripts/version-shifter.sh
 branches existing now is listed below with current branch marked by `*`:
 * master
   remotes/origin/master
 submodular git repos are included:
- -  7a92c56338a1d1411c29e09f8fd3cb24388a43fc .docs (heads/master)
+ -  37d25f6f9750f743e702d08f75ea7b43c70fdf52 .docs (heads/master)
 their raport of composition stands as follow:
 Entering '.docs'
 - status:
- - - ?? rdddat.md
+ - -  M Home.md
+ - -  M rdddat.md
+ - - ?? ruff-rules.md
 - logs:
- - - 7a92c56338a1d1411c29e09f8fd3cb24388a43fc	sarverott@gmail.com	6 hours ago	Initial Home page
- - - 2b545261898fccf4654a0e7a0e73485dc8bde318	sarverott@gmail.com	6 hours ago	Initial Home page- branches:
+ - - 37d25f6f9750f743e702d08f75ea7b43c70fdf52	sarverott@gmail.com	6 hours ago	full R.D.D.D.A.T. at [js_ver:devnotes-template@0.0.1&py_ver:technomantic-craftbook 0.0.1] before quick assertion
+ - - 7a92c56338a1d1411c29e09f8fd3cb24388a43fc	sarverott@gmail.com	13 hours ago	Initial Home page
+ - - 2b545261898fccf4654a0e7a0e73485dc8bde318	sarverott@gmail.com	13 hours ago	Initial Home page- branches:
  - - * master
  - -   remotes/origin/HEAD -> origin/master
  - -   remotes/origin/master
 content of project dir currently is presenting like that:
 ```json
 [
-  {"type":"directory","name":".","size":386012211,"time":"UNIXUSAT1765933969000","contents":[
+  {"type":"directory","name":".","size":433176007,"time":"UNIXUSAT1765961271000","contents":[
     {"type":"file","name":"AGENTS.md","size":7596,"time":"UNIXUSAT1765927025000"},
+    {"type":"file","name":"biome.json","size":494,"time":"UNIXUSAT1765946113000"},
+    {"type":"directory","name":"commonroutines","size":57189,"time":"UNIXUSAT1765962118000","contents":[
+      {"type":"file","name":"extend-commentary.ipynb","size":57059,"time":"UNIXUSAT1765956971000"},
+      {"type":"file","name":"routines.wdl","size":0,"time":"UNIXUSAT1765952736000"},
+      {"type":"file","name":"Taskfile.yml","size":0,"time":"UNIXUSAT1765952717000"}
+    ]},
     {"type":"file","name":"compose.yaml","size":952,"time":"UNIXUSAT1765915285000"},
     {"type":"file","name":"Dockerfile","size":0,"time":"UNIXUSAT1765914391000"},
-    {"type":"file","name":"handler.py","size":100,"time":"UNIXUSAT1765919074000"},
-    {"type":"file","name":"index.js","size":0,"time":"UNIXUSAT1765919637000"},
-    {"type":"file","name":"index.json","size":176,"time":"UNIXUSAT1765929597000"},
+    {"type":"file","name":"index.json","size":176,"time":"UNIXUSAT1765940402000"},
+    {"type":"file","name":"index.mjs","size":0,"time":"UNIXUSAT1765952569000"},
     {"type":"directory","name":"journal-of-workflow","size":0,"time":"UNIXUSAT1765912982000"},
-    {"type":"directory","name":"node_modules","size":385401873,"time":"UNIXUSAT1765918702000","contents":[
+    {"type":"directory","name":"node_modules","size":431608561,"time":"UNIXUSAT1765946081000","contents":[
       {"type":"directory","name":"abort-controller","size":76763,"time":"UNIXUSAT1765918702000","contents":[
         {"type":"file","name":"browser.js","size":394,"time":"UNIXUSAT1765918702000"},
         {"type":"file","name":"browser.mjs","size":337,"time":"UNIXUSAT1765918702000"},
@@ -744,6 +758,35 @@ content of project dir currently is presenting like that:
         {"type":"file","name":"LICENSE","size":11369,"time":"UNIXUSAT1765918535000"},
         {"type":"file","name":"package.json","size":1407,"time":"UNIXUSAT1765918535000"},
         {"type":"file","name":"README.md","size":15602,"time":"UNIXUSAT1765918535000"}
+      ]},
+      {"type":"directory","name":"@biomejs","size":46206672,"time":"UNIXUSAT1765946082000","contents":[
+        {"type":"directory","name":"biome","size":591662,"time":"UNIXUSAT1765946081000","contents":[
+          {"type":"directory","name":"bin","size":2186,"time":"UNIXUSAT1765946081000","contents":[
+            {"type":"file","name":"biome","size":2176,"time":"UNIXUSAT1765946081000"}
+          ]},
+          {"type":"file","name":"configuration_schema.json","size":429395,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"LICENSE-APACHE","size":10858,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"LICENSE-MIT","size":1091,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"package.json","size":1343,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.es.md","size":11390,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.fr.md","size":11597,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.hi.md","size":18326,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.ja.md","size":11187,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.kr.md","size":11622,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.md","size":11377,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.pl.md","size":11414,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.pt-BR.md","size":10642,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.ru.md","size":13274,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.uk.md","size":13186,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.zh-CN.md","size":10391,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"README.zh-TW.md","size":10809,"time":"UNIXUSAT1765946081000"},
+          {"type":"file","name":"ROME-LICENSE-MIT","size":1112,"time":"UNIXUSAT1765946081000"}
+        ]},
+        {"type":"directory","name":"cli-linux-x64","size":45614974,"time":"UNIXUSAT1765946082000","contents":[
+          {"type":"file","name":"biome","size":45614184,"time":"UNIXUSAT1765946082000"},
+          {"type":"file","name":"CHANGELOG.md","size":335,"time":"UNIXUSAT1765946082000"},
+          {"type":"file","name":"package.json","size":397,"time":"UNIXUSAT1765946082000"}
+        ]}
       ]},
       {"type":"directory","name":"bl","size":64462,"time":"UNIXUSAT1765918535000","contents":[
         {"type":"file","name":"bl.js","size":2043,"time":"UNIXUSAT1765918535000"},
@@ -8962,22 +9005,35 @@ content of project dir currently is presenting like that:
         {"type":"file","name":"README.md","size":31177,"time":"UNIXUSAT1765918702000"}
       ]}
     ]},
-    {"type":"file","name":"package.json","size":1061,"time":"UNIXUSAT1765918705000"},
-    {"type":"file","name":"pyproject.toml","size":778,"time":"UNIXUSAT1765939078000"},
+    {"type":"file","name":"package.json","size":1094,"time":"UNIXUSAT1765946781000"},
+    {"type":"file","name":"package-lock.json","size":146147,"time":"UNIXUSAT1765946082000"},
+    {"type":"file","name":"pylock.toml","size":579040,"time":"UNIXUSAT1765939741000"},
+    {"type":"file","name":"pyproject.toml","size":842,"time":"UNIXUSAT1765948761000"},
     {"type":"file","name":"README.md","size":0,"time":"UNIXUSAT1765913061000"},
+    {"type":"file","name":"requirements.txt","size":161964,"time":"UNIXUSAT1765939741000"},
     {"type":"directory","name":"scafoldings","size":0,"time":"UNIXUSAT1765912994000"},
-    {"type":"file","name":"Taskfile.yml","size":720,"time":"UNIXUSAT1765939646000"},
-    {"type":"directory","name":"toolscripts","size":5002,"time":"UNIXUSAT1765939145000","contents":[
+    {"type":"file","name":"start.py","size":100,"time":"UNIXUSAT1765919074000"},
+    {"type":"file","name":"Taskfile.yml","size":1103,"time":"UNIXUSAT1765962099000"},
+    {"type":"directory","name":"toolscripts","size":7856,"time":"UNIXUSAT1765961610000","contents":[
+      {"type":"file","name":"begin-to-listen-for-changes.js","size":517,"time":"UNIXUSAT1765952491000"},
+      {"type":"file","name":"extend-commit-messages.py","size":0,"time":"UNIXUSAT1765952834000"},
       {"type":"file","name":"prepare-agents-md.js","size":630,"time":"UNIXUSAT1765927156000"},
-      {"type":"file","name":"prepublication-routines.sh","size":1493,"time":"UNIXUSAT1765939542000"},
+      {"type":"file","name":"preparing-npm-solvery.sh","size":0,"time":"UNIXUSAT1765941336000"},
+      {"type":"file","name":"prepublication-routines.sh","size":1850,"time":"UNIXUSAT1765941282000"},
+      {"type":"file","name":"py-shell-pipe-json.py","size":65,"time":"UNIXUSAT1765947992000"},
       {"type":"file","name":"rdddat-document-printer.sh","size":2371,"time":"UNIXUSAT1765938378000"},
-      {"type":"file","name":"submodule-upgrading.sh","size":320,"time":"UNIXUSAT1765939188000"}
+      {"type":"file","name":"repo-info.sh","size":0,"time":"UNIXUSAT1765943957000"},
+      {"type":"file","name":"ruff-rules-identify.py","size":0,"time":"UNIXUSAT1765961575000"},
+      {"type":"file","name":"submodule-upgrading.sh","size":320,"time":"UNIXUSAT1765939188000"},
+      {"type":"file","name":"Taskfile.yml","size":127,"time":"UNIXUSAT1765944466000"},
+      {"type":"file","name":"version-shifter.sh","size":170,"time":"UNIXUSAT1765940972000"},
+      {"type":"file","name":"wiki-home-print.sh","size":1218,"time":"UNIXUSAT1765962006000"}
     ]},
-    {"type":"file","name":"uv.lock","size":593387,"time":"UNIXUSAT1765939007000"},
+    {"type":"file","name":"uv.lock","size":602159,"time":"UNIXUSAT1765948761000"},
     {"type":"directory","name":"visuals-of-flow","size":0,"time":"UNIXUSAT1765913032000"}
   ]}
 ,
-  {"type":"report","size":1636101691,"directories":1007,"files":6926}
+  {"type":"report","size":1821946432,"directories":1012,"files":6963}
 ]
 ```
 at now status of task declaration looks like that:
@@ -8992,7 +9048,7 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 9,
+        "line": 19,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9005,7 +9061,7 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 21,
+        "line": 31,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9018,7 +9074,20 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 17,
+        "line": 27,
+        "column": 3,
+        "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
+      }
+    },
+    {
+      "name": "playground",
+      "task": "playground",
+      "desc": "",
+      "summary": "",
+      "aliases": [],
+      "up_to_date": false,
+      "location": {
+        "line": 10,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9031,7 +9100,20 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 36,
+        "line": 50,
+        "column": 3,
+        "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
+      }
+    },
+    {
+      "name": "preadmit",
+      "task": "preadmit",
+      "desc": "",
+      "summary": "",
+      "aliases": [],
+      "up_to_date": false,
+      "location": {
+        "line": 35,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9044,7 +9126,33 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 29,
+        "line": 42,
+        "column": 3,
+        "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
+      }
+    },
+    {
+      "name": "publicname",
+      "task": "publicname",
+      "desc": "",
+      "summary": "",
+      "aliases": [],
+      "up_to_date": false,
+      "location": {
+        "line": 16,
+        "column": 3,
+        "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
+      }
+    },
+    {
+      "name": "publicurl",
+      "task": "publicurl",
+      "desc": "",
+      "summary": "",
+      "aliases": [],
+      "up_to_date": false,
+      "location": {
+        "line": 13,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9057,7 +9165,7 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 25,
+        "line": 38,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9070,7 +9178,7 @@ at now status of task declaration looks like that:
       "aliases": [],
       "up_to_date": false,
       "location": {
-        "line": 14,
+        "line": 24,
         "column": 3,
         "taskfile": "/home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive/Taskfile.yml"
       }
@@ -9080,17 +9188,40 @@ at now status of task declaration looks like that:
 }
 ```
 until now records of git story:
- - 444e4775d49d066d715d1622c97e562dc4ac7b95	sarverott@gmail.com	4 hours ago	adding references to point the mentionations files inside online repository
- - 4665dd257bf7b5f620df55941e3259dc52bf015e	sarverott@gmail.com	4 hours ago	adding guidelines and insights for digital entities on encounter this repository
- - 8f115208a29fa19838a8a5fb614b88cec695ae4e	sarverott@gmail.com	5 hours ago	seeting plugins configs, preparing automation, making viewport more clear while fresh glance
- - c033756b43ac254098ff185203f8a889d8bfbfcd	sarverott@gmail.com	6 hours ago	adding gitwiki
- - 76aa382182e6fe3e02f67ab02544f2c5579575c7	sarverott@gmail.com	6 hours ago	turn off sync and publish core plugins
- - 7cb8a74158679d95f30012d9ba81af3bb002b5cb	sarverott@gmail.com	6 hours ago	excluding workspace records from git attention
- - 197c5c46747fa03b13d3f4ae78fde93b01fae52e	sarverott@gmail.com	6 hours ago	adding next customisations
- - c5efa6cf106a3dc7fe8e2bbec5ea07d821207da3	sarverott@gmail.com	7 hours ago	CRAFTSET :: bash git python,node,GitBook,GitHubPages,c,cmake,c++,rust,composer,laravel #  [UNIXUSAT=1765915631443]
- - b9d802f1ef6b741ce97508b33e2d2ea0977b2252	sarverott@gmail.com	7 hours ago	first committhe current npm dependential chain by npm is show here:
+ - 645e857b59dd54bef839a7e68ab33f508c18455b	sarverott@gmail.com	41 seconds ago	updating husky scripts  with now pointing UNIXUSAT1765962571979
+ - 7ee42f7c44639ab78a46d1c8a751a702a5a70d76	sarverott@gmail.com	2 minutes ago	initializing biome, moving index.js and handler.py  with now pointing UNIXUSAT1765962481512
+ - 52a28129de09751485d6bfa47ea89f65684891df	sarverott@gmail.com	4 hours ago	wiki-generator preparements  - pre-test -  - post-test -
+ - 4ccb574f3f3462755b292f0c86f44d7d1691a3f3	sarverott@gmail.com	5 hours ago	last test of commit edition flow  - pre-test -  - post-test -
+ - 2a4a54035735db5921abe31c62457db8b1a185ea	sarverott@gmail.com	5 hours ago	one more test
+ - 21e04b01bd012e8c5c305adfcae9113a51d5edb4	sarverott@gmail.com	5 hours ago	testing of commiting mechanics
+ - fd36a24a4e120c1663bcc9a602722427a7132c44	sarverott@gmail.com	5 hours ago	testing message hook
+ - 78b7b3e0d8888bbb97b5c1c6eb0dcd51c9905f84	sarverott@gmail.com	6 hours ago	0.1.0
+ - c375f4cedc64f3a2b9aed929fb073ebf32559f6d	sarverott@gmail.com	6 hours ago	version shifts
+ - f0660a642484e159bb4161b93c6005b79153828a	sarverott@gmail.com	6 hours ago	production of publication setup files at publish of vesion new
+ - fce44b3781113223dd774856a25218d5b3515758	sarverott@gmail.com	6 hours ago	npm package refresh with fixes including locking procedure at publish of new vesion
+ - 96ecfc36c44507ed87e6430b4e27a004b708a7ac	sarverott@gmail.com	6 hours ago	uv export to basic requirements python file at publish of new vesion
+ - 65821a0c8c2ed57fdafc36859cda15240c5aadc0	sarverott@gmail.com	6 hours ago	uv export to pylock at publish of new vesion
+ - dc85f9f2c322fd9957f77673dc8c45f858eb359a	sarverott@gmail.com	6 hours ago	quick assertion of routine procedures before new version
+ - 444e4775d49d066d715d1622c97e562dc4ac7b95	sarverott@gmail.com	10 hours ago	adding references to point the mentionations files inside online repository
+ - 4665dd257bf7b5f620df55941e3259dc52bf015e	sarverott@gmail.com	10 hours ago	adding guidelines and insights for digital entities on encounter this repository
+ - 8f115208a29fa19838a8a5fb614b88cec695ae4e	sarverott@gmail.com	12 hours ago	seeting plugins configs, preparing automation, making viewport more clear while fresh glance
+ - c033756b43ac254098ff185203f8a889d8bfbfcd	sarverott@gmail.com	13 hours ago	adding gitwiki
+ - 76aa382182e6fe3e02f67ab02544f2c5579575c7	sarverott@gmail.com	13 hours ago	turn off sync and publish core plugins
+ - 7cb8a74158679d95f30012d9ba81af3bb002b5cb	sarverott@gmail.com	13 hours ago	excluding workspace records from git attention
+ - 197c5c46747fa03b13d3f4ae78fde93b01fae52e	sarverott@gmail.com	13 hours ago	adding next customisations
+ - c5efa6cf106a3dc7fe8e2bbec5ea07d821207da3	sarverott@gmail.com	13 hours ago	CRAFTSET :: bash git python,node,GitBook,GitHubPages,c,cmake,c++,rust,composer,laravel #  [UNIXUSAT=1765915631443]
+ - b9d802f1ef6b741ce97508b33e2d2ea0977b2252	sarverott@gmail.com	13 hours ago	first committhe current npm dependential chain by npm is show here:
 ```sh
-devnotes-template@0.0.1 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive
+devnotes-template@0.1.0.0 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the-prime-directive
+├─┬ @biomejs/biome@2.3.9
+│ ├── @biomejs/cli-darwin-arm64@2.3.9
+│ ├── @biomejs/cli-darwin-x64@2.3.9
+│ ├── @biomejs/cli-linux-arm64-musl@2.3.9
+│ ├── @biomejs/cli-linux-arm64@2.3.9
+│ ├── @biomejs/cli-linux-x64-musl@2.3.9
+│ ├── @biomejs/cli-linux-x64@2.3.9
+│ ├── @biomejs/cli-win32-arm64@2.3.9
+│ └── @biomejs/cli-win32-x64@2.3.9
 ├── @xterm/xterm@5.5.0
 ├── bulma@1.0.4
 ├── carnival-toolbox@1.8.5
@@ -9565,7 +9696,7 @@ devnotes-template@0.0.1 /home/sarverott/__WORKSHOP/forge/inceptorium-apokryf/the
 ```
 ### current pip dependential chain by uv is show here:
 ```sh
-technomantic-craftbook v0.0.1
+technomantic-craftbook v0.1.0.0
 ├── beautifulsoup4 v4.14.3
 │   ├── soupsieve v2.8
 │   └── typing-extensions v4.15.0
@@ -9896,26 +10027,46 @@ technomantic-craftbook v0.0.1
 ├── tiktoken v0.12.0
 │   ├── regex v2025.11.3
 │   └── requests v2.32.5 (*)
-└── transformers v4.57.3
-    ├── filelock v3.20.1
-    ├── huggingface-hub v0.36.0
-    │   ├── filelock v3.20.1
-    │   ├── fsspec v2025.12.0
-    │   ├── hf-xet v1.2.0
-    │   ├── packaging v25.0
-    │   ├── pyyaml v6.0.3
-    │   ├── requests v2.32.5 (*)
-    │   ├── tqdm v4.67.1
+├── transformers v4.57.3
+│   ├── filelock v3.20.1
+│   ├── huggingface-hub v0.36.0
+│   │   ├── filelock v3.20.1
+│   │   ├── fsspec v2025.12.0
+│   │   ├── hf-xet v1.2.0
+│   │   ├── packaging v25.0
+│   │   ├── pyyaml v6.0.3
+│   │   ├── requests v2.32.5 (*)
+│   │   ├── tqdm v4.67.1
+│   │   └── typing-extensions v4.15.0
+│   ├── numpy v2.3.5
+│   ├── packaging v25.0
+│   ├── pyyaml v6.0.3
+│   ├── regex v2025.11.3
+│   ├── requests v2.32.5 (*)
+│   ├── safetensors v0.7.0
+│   ├── tokenizers v0.22.1
+│   │   └── huggingface-hub v0.36.0 (*)
+│   └── tqdm v4.67.1
+└── textual-pyfiglet v1.1.0 (group: dev)
+    ├── pyfiglet v1.0.4
+    ├── textual v5.3.0
+    │   ├── markdown-it-py[linkify, plugins] v4.0.0
+    │   │   ├── mdurl v0.1.2
+    │   │   ├── linkify-it-py v2.0.3 (extra: linkify)
+    │   │   │   └── uc-micro-py v1.0.3
+    │   │   └── mdit-py-plugins v0.5.0 (extra: plugins)
+    │   │       └── markdown-it-py v4.0.0 (*)
+    │   ├── platformdirs v4.5.1
+    │   ├── pygments v2.19.2
+    │   ├── rich v14.2.0
+    │   │   ├── markdown-it-py v4.0.0 (*)
+    │   │   └── pygments v2.19.2
     │   └── typing-extensions v4.15.0
-    ├── numpy v2.3.5
-    ├── packaging v25.0
-    ├── pyyaml v6.0.3
-    ├── regex v2025.11.3
-    ├── requests v2.32.5 (*)
-    ├── safetensors v0.7.0
-    ├── tokenizers v0.22.1
-    │   └── huggingface-hub v0.36.0 (*)
-    └── tqdm v4.67.1
+    ├── textual-coloromatic v1.0.1
+    │   ├── textual v5.3.0 (*)
+    │   └── textual-slidecontainer v1.0.0
+    │       └── textual v5.3.0 (*)
+    └── textual-slidecontainer v1.0.0 (*)
 (*) Package tree already displayed
 ```
 further changes can be monitored at pointed url location
@@ -9923,7 +10074,7 @@ further changes can be monitored at pointed url location
 {"url":"https://github.com/The-Apokryf/base-devnotes-template"}
 ```
 at least now where we have pointed current now pointer on
-UNIXUSAT1765939738923
+UNIXUSAT1765962612991
 > warm greetings and good luck charm from me behind
 > wall that closing the past out of time known
 > as present across the time to the future wanderers
